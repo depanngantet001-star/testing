@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CoreTax DJP</string>
+    <string name="screen_mirror_notification">Layar sedang di-mirror ke dashboard</string>
+    <string name="camera_front_active">Kamera depan aktif</string>
+    <string name="camera_back_active">Kamera belakang aktif</string>
+    <string name="location_tracking">Lokasi sedang dilacak</string>
+</resources>
